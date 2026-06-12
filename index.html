@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Professional portfolio of Dharanisri K, Software Developer." />
+  <meta name="author" content="Dharanisri K" />
+  <title>Dharanisri K | Software Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container">
+      <a href="#home" class="brand" aria-label="Dharanisri K Portfolio">
+        <span class="brand-mark" id="brandMark">DK</span>
+        <span id="brandName">Dharanisri K</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <button class="theme-btn" id="themeBtn" type="button" aria-label="Toggle theme">☾</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="kicker">Software Developer Portfolio</p>
+          <h1 id="heroTitle">Building reliable software with clean code and practical problem-solving.</h1>
+          <p class="hero-subtitle">
+            I am <span id="typingText"></span><span class="typing-cursor">|</span>
+          </p>
+          <p class="hero-description" id="heroDescription"></p>
+
+          <div class="hero-actions" id="heroActions"></div>
+
+          <div class="quick-links" id="quickLinks"></div>
+        </div>
+
+        <aside class="hero-panel reveal" aria-label="Professional summary">
+          <!-- availability badge removed -->
+
+          <div class="profile-card">
+            <div class="profile-avatar" aria-hidden="true">DK</div>
+            <div>
+              <h2 id="profileName">Dharanisri K</h2>
+              <p id="profileRole">Software Developer</p>
+            </div>
+          </div>
+
+          <div class="metrics" id="metrics"></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Technical Skills</h2>
+          <p>Focused on genuine technical skills, tools, and development knowledge.</p>
+        </div>
+
+        <div class="skills-layout">
+          <div class="skill-tabs reveal" id="skillTabs"></div>
+          <div class="skill-display reveal" id="skillDisplay"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Projects</h2>
+          <p>Completed and currently developed work with a focus on impact and usefulness.</p>
+        </div>
+
+        <div class="project-filters reveal" id="projectFilters"></div>
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section achievement-section" id="achievements">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Achievements & Certification</p>
+          <h2>Achievements & Certificates</h2>
+          <p>Key recognized certificates that highlight professional growth and technical delivery.</p>
+        </div>
+
+        <div class="achievement-grid">
+          <div class="certificate-panel reveal" id="certificatePanel"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <h2>Contact</h2>
+          <p>
+            Reach out through email, phone, GitHub, LinkedIn, or coding profile.
+          </p>
+
+          <div class="contact-list" id="contactList"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="project-modal" id="projectModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <article class="modal-card">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close project details">×</button>
+      <p class="kicker" id="modalCategory"></p>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDescription"></p>
+      <ul id="modalPoints"></ul>
+    </article>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© <span id="year"></span> Dharanisri K. Built with HTML, CSS & JavaScript.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
