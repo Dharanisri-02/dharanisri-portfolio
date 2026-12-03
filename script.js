@@ -33,6 +33,11 @@ const portfolioData = {
       href: "https://www.linkedin.com/in/dharanisri-kanagaraj-885b8632a"
     },
     {
+      label: "LeetCode",
+      value: "dharanisri02",
+      href: "https://leetcode.com/u/dharanisri02/"
+    },
+    {
       label: "Email",
       value: "kanagarajdharani495@gmail.com",
       href: "mailto:kanagarajdharani495@gmail.com"
@@ -44,7 +49,7 @@ const portfolioData = {
     }
   ],
   metrics: [
-    { label: "Projects", value: "2" },
+    { label: "Projects", value: "3" },
     { label: "Languages", value: "2" }
   ],
   achievements: [
@@ -66,8 +71,9 @@ const portfolioData = {
   ],
   certifications: [
     { title: "Business Intelligence & Analytics (Elite)", issuer: "NPTEL", year: "" },
-    { title: "Responsible and Safe AI Systems", issuer: "NPTEL", year: "" },
+    { title: "Privacy and Security in Online Social Media (Elite+Silver)", issuer: "NPTEL", year: "" },
     { title: "Industry 4.0 & Industrial IoT (Elite+Silver - Top 5%)", issuer: "NPTEL", year: "" },
+    { title: "AWS Cloud Practitioner Essentials", issuer: "AWS", year: "" },
     { title: "Java Programming", issuer: "CodeTantra", year: "" },
     { title: "MATLAB Onramp", issuer: "MathWorks", year: "" }
   ],
@@ -93,16 +99,40 @@ const portfolioData = {
   ],
   projects: [
     {
-      title: "AI Driven Food Redistribution",
-      category: "AI",
-      date: "10/2024",
+      title: "EmployeeHub – Secure Employee Management System",
+      category: "Full Stack",
+      date: "07/2026",
       status: "Completed",
       description:
-        "An AI-based platform that predicts surplus food and connects it with organizations in need.",
+        "Developed a MERN admin dashboard with Recharts analytics, server-side search/filter/sort/pagination, CSV export, light/dark themes, and an audit log.",
       points: [
-        "Predicted surplus food availability using data-driven logic.",
-        "Connected food sources with organizations that need support.",
-        "Implemented data collection and logistics optimization for efficient distribution."
+        "Hardened backend security using HTTP-only JWT session cookies, bcryptjs, Helmet, rate limiting, strict CORS, and Mongoose schema validation.",
+        "Technologies: MongoDB, Express.js, React, Node.js, Mongoose, Recharts, JWT, Helmet, REST APIs"
+      ]
+    },
+    {
+      title: "Secure Digital Banking Platform",
+      category: "Full Stack",
+      date: "10/2026",
+      status: "Completed",
+      description:
+        "A secure and scalable digital banking platform developed during the Infosys Springboard Internship to simplify banking operations and financial management.",
+      points: [
+        "Implemented customer account management and transaction processing.",
+        "Integrated microservices using REST APIs for seamless communication.",
+        "Utilized Java, Spring Boot, and PostgreSQL for efficient backend operations and secure data management."
+      ]
+    },
+    {
+      title: "Client Dashboard – Business Management",
+      category: "Full Stack",
+      date: "07/2026",
+      status: "Completed",
+      description:
+        "Built a full-stack client portal using React (Vite), React Router, and Axios for overview analytics, project timelines, payments, and client profiles.",
+      points: [
+        "Engineered a layered Express.js REST API (v2) with MySQL, JWT auth, bcrypt hashing, request validation, and CRUD endpoints for payments and milestones.",
+        "Technologies: React, Vite, Node.js, Express.js, MySQL, JWT, bcrypt, Axios, REST APIs"
       ]
     },
     {
@@ -112,6 +142,10 @@ const portfolioData = {
       status: "Completed",
       description:
         "An IoT-based safety system using RFID and GPS to track school IDs and detect unusual activity.",
+      cardPoints: [
+        "Enabled real-time location monitoring to enhance student safety and support emergency response.",
+        "Designed an automated safety mechanism to improve communication between students, parents, and school authorities."
+      ],
       points: [
         "Used RFID and GPS concepts for school ID tracking.",
         "Designed to detect unusual activity and improve safety response.",
@@ -308,7 +342,7 @@ function renderProjects() {
         <h3>${project.title}</h3>
         <p>${project.description}</p>
         <ul class="project-points">
-          ${project.points.slice(0, 2).map((point) => `<li>${point}</li>`).join("")}
+          ${(project.cardPoints || project.points.slice(0, 2)).map((point) => `<li>${point}</li>`).join("")}
         </ul>
         <button class="btn btn-ghost" type="button" data-project="${portfolioData.projects.indexOf(project)}">
           View Details
